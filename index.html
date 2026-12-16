@@ -4,94 +4,234 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#100D1D">
 <title>Divine Tower — Página dos testadores</title>
-<style>
-  :root{--bg:#0d0b14;--panel:#171326;--line:#3a2f5c;--ink:#ece7ff;--dim:#a79fc4;--gold:#f2c14e;--ok:#7be0a1;--warn:#ff9f6b}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
-  main{max-width:760px;margin:0 auto;padding:32px 18px 64px}
-  h1{font-size:2rem;margin:0 0 4px;letter-spacing:.5px}
-  h1 span{color:var(--gold)}
-  .sub{color:var(--dim);margin:0 0 28px}
-  section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0}
-  h2{font-size:1.15rem;margin:0 0 10px;color:var(--gold)}
-  ol,ul{margin:8px 0 0;padding-left:22px}
-  li{margin:6px 0}
-  .baixar{display:inline-block;background:var(--gold);color:#1a1405;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:8px;font-size:1.05rem}
-  .baixar:hover,.baixar:focus{filter:brightness(1.1);outline:2px solid #fff}
-  .meta{color:var(--dim);font-size:.9rem;margin-top:10px}
-  code{background:#0b0916;border:1px solid var(--line);border-radius:4px;padding:1px 6px;word-break:break-all}
-  .aviso{border-color:#6b4a2a;background:#1d1610}
-  .aviso h2{color:var(--warn)}
-  a{color:#9fc4ff}
-  footer{color:var(--dim);font-size:.85rem;margin-top:30px}
-</style>
+<meta name="description" content="Página privada dos testadores do teste fechado do co-op de Divine Tower pela rede da Steam.">
+<link rel="icon" href="assets/torre.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/torre.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/pagina.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>Divine <span>Tower</span></h1>
-  <p class="sub">Página dos testadores · teste fechado do co-op pela rede da Steam</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-user" viewBox="0 0 12 12"><path fill="#100D1D" d="M3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM2 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM9 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM10 8h1v1h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1z"/><path fill="#F4EEDC" d="M3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#E7B95D" d="M2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1z"/></symbol>
+<symbol id="i-pasta" viewBox="0 0 12 12"><path fill="#100D1D" d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM1 3h1v1h-1zM11 3h1v1h-1zM1 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM11 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1z"/><path fill="#E7B95D" d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1z"/><path fill="#8554C8" d="M6 4h1v1h-1zM6 6h1v1h-1zM6 8h1v1h-1z"/><path fill="#F4EEDC" d="M6 5h1v1h-1zM6 7h1v1h-1z"/></symbol>
+<symbol id="i-jogar" viewBox="0 0 12 12"><path fill="#100D1D" d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM10 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM10 8h1v1h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h1v1h-1zM10 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1z"/><path fill="#8554C8" d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1z"/><path fill="#38205F" d="M2 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1z"/><path fill="#E7B95D" d="M4 4h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM4 10h1v1h-1z"/></symbol>
+<symbol id="i-aviso" viewBox="0 0 12 12"><path fill="#100D1D" d="M5 0h1v1h-1zM6 0h1v1h-1zM4 1h1v1h-1zM7 1h1v1h-1zM3 2h1v1h-1zM8 2h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM10 7h1v1h-1zM0 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1z"/><path fill="#E7B95D" d="M5 1h1v1h-1zM6 1h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1z"/></symbol>
+<symbol id="i-estrela" viewBox="0 0 12 12"><path fill="#F4EEDC" d="M5 0h1v1h-1zM6 0h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM11 6h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1z"/><path fill="#E7B95D" d="M5 2h1v1h-1zM6 2h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1z"/></symbol>
+<symbol id="i-carta" viewBox="0 0 12 12"><path fill="#100D1D" d="M1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM1 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1z"/><path fill="#8554C8" d="M2 3h1v1h-1zM9 3h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1z"/><path fill="#F4EEDC" d="M3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1z"/></symbol>
+<symbol id="i-escudo" viewBox="0 0 12 12"><path fill="#100D1D" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM10 2h1v1h-1zM1 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM2 7h1v1h-1zM9 7h1v1h-1zM3 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1z"/><path fill="#E7B95D" d="M2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1z"/><path fill="#8554C8" d="M5 2h1v1h-1zM6 2h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1z"/></symbol>
+<symbol id="i-ajuda" viewBox="0 0 12 12"><path fill="#100D1D" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM0 1h1v1h-1zM11 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM11 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1z"/><path fill="#E7B95D" d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1z"/></symbol>
+</defs>
+</svg>
 
-  <section>
-    <h2>Baixar a versão de teste</h2>
-    <p><a class="baixar" href="https://github.com/ozlima/Divine-Tower-Testers/releases/download/v0.33.8-steam/Divine-Tower-Teste-Steam-0.33.8.zip">Baixar Divine Tower — Teste Steam 0.33.8 (153 MB)</a></p>
-    <p class="meta">Só Windows 64 bits. SHA-256 do arquivo:<br><code>5a130c822edb83055dcaa678a96ebc179a62f4de2572fbedcb7b48e155021bdf</code></p>
-    <p class="meta">Para conferir, no PowerShell: <code>Get-FileHash .\Divine-Tower-Teste-Steam-0.33.8.zip</code></p>
+<a class="pular" href="#baixar">Ir para o download</a>
+
+<header class="hero" id="topo">
+  <picture class="hero__bg">
+    <source media="(max-width: 860px)" srcset="assets/img/abertura-960.webp">
+    <img src="assets/img/abertura-1672.webp" width="1672" height="941" fetchpriority="high" data-parallax="0.06"
+         alt="Arte de abertura de Divine Tower: uma arcanista de cabelos violeta, um guardião de armadura com uma espada luminosa e uma caçadora de arco com uma raposa, diante da Torre dourada sob uma lua crescente.">
+  </picture>
+  <div class="hero__estrelas" aria-hidden="true"></div>
+  <div class="hero__nevoa" aria-hidden="true"><i></i><i></i></div>
+  <div class="hero__veu" aria-hidden="true"></div>
+
+  <div class="hero__conteudo">
+    <div class="hero__bloco">
+      <h1>
+        <img class="logo" src="assets/img/logo-960.webp" width="960" height="640" alt="Divine Tower">
+        <span class="sr">Página dos testadores</span>
+      </h1>
+      <p class="hero__rotulo">Página dos testadores</p>
+      <p class="selo">Teste fechado do <b style="white-space:nowrap">co-op</b> pela rede da Steam</p>
+      <a class="botao" href="https://github.com/ozlima/Divine-Tower-Testers/releases/download/v0.33.8-steam/Divine-Tower-Teste-Steam-0.33.8.zip">
+        <span class="botao__t">Baixar o teste</span>
+        <span class="botao__s">Divine Tower — Teste Steam 0.33.8 (153 MB)</span>
+      </a>
+      <p class="hero__nota">Só Windows 64 bits · arquivo ZIP</p>
+      <a class="rolar" href="#passos">Como testar</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- Download -->
+  <section class="secao secao--clara" id="baixar" aria-labelledby="t-baixar">
+    <div class="conteudo">
+      <div class="painel baixar" data-revelar>
+        <h2 class="titulo titulo--centro" id="t-baixar"><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>Baixar a versão de teste<svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg></h2>
+        <a class="botao" href="https://github.com/ozlima/Divine-Tower-Testers/releases/download/v0.33.8-steam/Divine-Tower-Teste-Steam-0.33.8.zip">
+          <span class="botao__t">Baixar o teste</span>
+          <span class="botao__s">Baixar Divine Tower — Teste Steam 0.33.8 (153 MB)</span>
+        </a>
+        <p class="meta">Só Windows 64 bits. SHA-256 do arquivo:</p>
+        <code class="hash">5a130c822edb83055dcaa678a96ebc179a62f4de2572fbedcb7b48e155021bdf</code>
+        <p class="meta">Para conferir, no PowerShell: <code>Get-FileHash .\Divine-Tower-Teste-Steam-0.33.8.zip</code></p>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Como testar (3 passos)</h2>
-    <ol>
-      <li>Abra o aplicativo da <strong>Steam</strong> e entre na <strong>sua</strong> conta (não use o modo offline).</li>
-      <li>Extraia o ZIP inteiro numa pasta (clique direito → <em>Extrair tudo</em>). Não rode de dentro do ZIP.</li>
-      <li>Abra <code>DivineTower-TesteSteam.exe</code> com dois cliques. O programa confere a Steam e a rede sozinho e abre o jogo.</li>
-    </ol>
+  <!-- Passos -->
+  <section class="secao" id="passos" aria-labelledby="t-passos" style="padding-top:clamp(40px,6vw,70px)">
+    <div class="conteudo">
+      <div class="cabeca" data-revelar>
+        <h2 class="titulo titulo--centro" id="t-passos">Como testar (3 passos)</h2>
+      </div>
+      <ol class="passos">
+        <li data-revelar style="--i:0"><div class="painel passo">
+          <span class="passo__ic" aria-hidden="true"><svg class="icone"><use href="#i-user"/></svg><span class="passo__n"></span></span>
+          <p>Abra o aplicativo da <strong>Steam</strong> e entre na <strong>sua</strong> conta (não use o modo offline).</p>
+        </div></li>
+        <li data-revelar style="--i:1"><div class="painel passo">
+          <span class="passo__ic" aria-hidden="true"><svg class="icone"><use href="#i-pasta"/></svg><span class="passo__n"></span></span>
+          <p>Extraia o ZIP inteiro numa pasta (clique direito → <em>Extrair tudo</em>). Não rode de dentro do ZIP.</p>
+        </div></li>
+        <li data-revelar style="--i:2"><div class="painel passo">
+          <span class="passo__ic" aria-hidden="true"><svg class="icone"><use href="#i-jogar"/></svg><span class="passo__n"></span></span>
+          <p>Abra <code>DivineTower-TesteSteam.exe</code> com dois cliques. O programa confere a Steam e a rede sozinho e abre o jogo.</p>
+        </div></li>
+      </ol>
+    </div>
   </section>
 
-  <section class="aviso">
-    <h2>Avisos que você vai ver</h2>
-    <ul>
-      <li><strong>"O Windows protegeu o computador":</strong> o programa não é assinado. Clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>.</li>
-      <li><strong>Spacewar:</strong> se o programa pedir, clique em <em>Instalar Spacewar</em>, confirme na janela da Steam (aceite o contrato) e aguarde. É o app de teste gratuito da Valve. Enquanto o teste estiver aberto, a Steam mostra que você está "jogando Spacewar".</li>
-    </ul>
+  <!-- Avisos -->
+  <section class="secao" aria-labelledby="t-avisos" style="padding-top:0">
+    <div class="conteudo">
+      <div class="painel painel--aviso" data-revelar>
+        <h2 class="titulo" id="t-avisos"><svg class="icone" aria-hidden="true"><use href="#i-aviso"/></svg>Avisos que você vai ver</h2>
+        <ul>
+          <li><strong>“O Windows protegeu o computador”:</strong> o programa não é assinado. Clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>.</li>
+          <li><strong>Spacewar:</strong> se o programa pedir, clique em <em>Instalar Spacewar</em>, confirme na janela da Steam (aceite o contrato) e aguarde. É o app de teste gratuito da Valve. Enquanto o teste estiver aberto, a Steam mostra que você está “jogando Spacewar”.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Jogar em dupla</h2>
-    <ul>
-      <li>Escolha <em>Iniciar jogo → Modo co-op</em>.</li>
-      <li>Quem cria a sala clica em <em>Criar sala</em> e passa o <strong>código de 6 letras</strong> ao amigo (aparece na tela de classes).</li>
-      <li>Quem entra clica na sala da lista ou digita o código em <em>Entrar com código</em>.</li>
-      <li>Para retomar uma jornada em dupla: <em>Continuar em dupla</em>. Os dois clicam; um cria a sala e o outro entra.</li>
-      <li>Não feche a janela do jogo durante o co-op: o amigo perde a conexão.</li>
-    </ul>
+  <!-- Jogar em dupla -->
+  <section class="secao secao--clara" id="dupla" aria-labelledby="t-dupla">
+    <div class="conteudo grade duas">
+      <div class="painel" data-revelar>
+        <h2 class="titulo" id="t-dupla"><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>Jogar em dupla</h2>
+        <ul>
+          <li>Escolha <em>Iniciar jogo → Modo co-op</em>.</li>
+          <li>Quem cria a sala clica em <em>Criar sala</em> e passa o <strong>código de 6 letras</strong> ao amigo (aparece na tela de classes).</li>
+          <li>Quem entra clica na sala da lista ou digita o código em <em>Entrar com código</em>.</li>
+          <li>Para retomar uma jornada em dupla: <em>Continuar em dupla</em>. Os dois clicam; um cria a sala e o outro entra.</li>
+          <li>Não feche a janela do jogo durante o co-op: o amigo perde a conexão.</li>
+        </ul>
+      </div>
+      <div class="jornadas" data-revelar style="--i:2">
+        <figure class="jornada">
+          <img class="pixel" src="assets/img/jornada-solo.webp" width="640" height="640" loading="lazy" alt="Arte em pixel art de um viajante encapuzado, de costas, subindo uma escadaria rumo a uma torre gótica iluminada sob uma estrela dourada.">
+          <figcaption>Solo</figcaption>
+        </figure>
+        <figure class="jornada">
+          <img class="pixel" src="assets/img/jornada-dupla.webp" width="640" height="640" loading="lazy" alt="Arte em pixel art de dois viajantes encapuzados, de costas, estendendo as mãos para um grande portal dourado diante de uma torre distante.">
+          <figcaption>Dupla</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>O que enviar de volta</h2>
-    <ul>
-      <li>Depois de alguns minutos em dupla, clique em <em>Copiar relatório</em> (canto inferior esquerdo do jogo ou tela de entrada) e cole o texto na conversa de quem convidou você.</li>
-      <li>O relatório traz versão, ping, perda estimada, se usou o relé da Steam e contadores de mensagens. <strong>Não traz seu SteamID, nem seu nome, nem endereços de rede.</strong></li>
-      <li>Conte também: travou? o amigo parecia "teleportar"? quanto demorou para conectar? jogou em casa ou no 4G?</li>
-    </ul>
+  <!-- Classes -->
+  <section class="secao faixa" id="classes" aria-labelledby="t-classes">
+    <div class="faixa__bg" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 860px)" srcset="assets/img/aurora-960.webp">
+        <img src="assets/img/aurora-1672.webp" width="1672" height="941" loading="lazy" alt="" data-parallax="0.1">
+      </picture>
+    </div>
+    <div class="conteudo">
+      <div class="cabeca" data-revelar>
+        <h2 class="titulo titulo--centro" id="t-classes"><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>Oito classes para testar<svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg></h2>
+        <p>Escolha a sua na tela de classes. Cada dupla pode combinar duas delas.</p>
+      </div>
+      <ul class="classes">
+        <li class="classe" data-revelar style="--i:0"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-guardiao.png" width="48" height="60" loading="lazy" alt="Guardião: herói de cabelo prateado com escudo azul e espada."></div><figcaption>Guardião</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:1"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-berserker.png" width="48" height="60" loading="lazy" alt="Berserker: guerreiro de cabelo e capa vermelhos com um machado."></div><figcaption>Berserker</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:2"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-cacador.png" width="48" height="60" loading="lazy" alt="Caçador: arqueiro de capuz verde com arco e flecha."></div><figcaption>Caçador</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:3"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-arcanista.png" width="48" height="60" loading="lazy" alt="Arcanista: maga de chapéu pontudo violeta com um cajado dourado."></div><figcaption>Arcanista</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:0"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-clerigo.png" width="48" height="60" loading="lazy" alt="Clériga: sacerdotisa de véu claro com auréola dourada e cetro."></div><figcaption>Clériga</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:1"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-assassino.png" width="48" height="60" loading="lazy" alt="Assassino: combatente encapuzado de preto e rosa com duas adagas."></div><figcaption>Assassino</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:2"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-artifice.png" width="48" height="60" loading="lazy" alt="Artífice: inventor de óculos de proteção com um canhão rúnico no braço."></div><figcaption>Artífice</figcaption></figure></li>
+        <li class="classe" data-revelar style="--i:3"><figure><div class="classe__palco"><img class="pixel" src="assets/img/classe-ari-ladina.png" width="48" height="60" loading="lazy" alt="Ladina: aventureira de cabelo castanho com uma grande lâmina rosada."></div><figcaption>Ladina</figcaption></figure></li>
+      </ul>
+    </div>
   </section>
 
-  <section>
-    <h2>Problemas comuns</h2>
-    <ul>
-      <li><strong>"A Steam não está aberta":</strong> abra a Steam, entre na conta e espere. O jogo tenta de novo sozinho.</li>
-      <li><strong>"Sala cheia ou fechada":</strong> o código está errado ou o amigo já saiu. Peça uma sala nova.</li>
-      <li>O progresso fica salvo na pasta do seu usuário do Windows, não na pasta extraída. Dá para apagar a pasta do jogo depois do teste.</li>
-    </ul>
+  <!-- Capturas -->
+  <section class="secao secao--clara" id="capturas" aria-labelledby="t-capturas">
+    <div class="conteudo">
+      <div class="cabeca" data-revelar>
+        <h2 class="titulo titulo--centro" id="t-capturas">Um olhar no jogo</h2>
+        <p>Capturas da versão em desenvolvimento. O que você vai ver no teste pode estar diferente.</p>
+      </div>
+      <div class="capturas">
+        <figure class="moldura c-grande" data-revelar>
+          <img class="pixel" src="assets/img/captura-combate.webp" width="1280" height="720" loading="lazy" alt="Captura do jogo: um caçador com uma raposa enfrenta um enorme besouro verde, com uma grande área de ataque vermelha no chão, barra do chefe no alto e habilidades na parte de baixo.">
+          <figcaption><b>Combate.</b> Barra do chefe no alto, habilidades embaixo e a área de perigo marcada no chão.</figcaption>
+        </figure>
+        <figure class="moldura c-tercio" data-revelar style="--i:0">
+          <img class="pixel" src="assets/img/captura-modos.webp" width="760" height="550" loading="lazy" alt="Captura da tela de escolha de jornada, com as opções História solo e Modo co-op.">
+          <figcaption><b>Modo co-op.</b> É a opção que você escolhe para o teste.</figcaption>
+        </figure>
+        <figure class="moldura c-tercio" data-revelar style="--i:1">
+          <img class="pixel" src="assets/img/captura-dupla.webp" width="380" height="377" loading="lazy" alt="Captura da seleção de classes em dupla: uma clériga e um assassino lado a lado numa plataforma de pedra diante da Torre.">
+          <figcaption><b>Seleção em dupla.</b> Cada um escolhe a sua classe.</figcaption>
+        </figure>
+        <figure class="moldura c-tercio" data-revelar style="--i:2">
+          <img class="pixel" src="assets/img/captura-vila.webp" width="910" height="480" loading="lazy" alt="Captura do jogo: um guardião com uma raposa numa praça de vila com casas de telhado vermelho, lampiões acesos e uma fonte de cristal.">
+          <figcaption><b>A vila.</b> Um respiro entre uma subida e outra.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Sobre este teste</h2>
-    <p>É um teste <strong>fechado</strong> do jogo Divine Tower, que ainda está em desenvolvimento. Por favor, não redistribua o arquivo. O jogo usa o AppID 480 (Spacewar) apenas para testar a rede da Steam e não é distribuído pela Valve. As salas do AppID 480 são compartilhadas com todos que usam o Spacewar; o jogo só mostra salas deste jogo e desta versão.</p>
-    <p>O pacote inclui a biblioteca <code>steam_api64.dll</code> da Steamworks SDK da Valve.</p>
+  <!-- Enviar de volta + problemas -->
+  <section class="secao" id="retorno" aria-labelledby="t-enviar">
+    <div class="conteudo grade duas">
+      <div class="painel" data-revelar>
+        <h2 class="titulo" id="t-enviar"><svg class="icone" aria-hidden="true"><use href="#i-carta"/></svg>O que enviar de volta</h2>
+        <ul>
+          <li>Depois de alguns minutos em dupla, clique em <em>Copiar relatório</em> (canto inferior esquerdo do jogo ou tela de entrada) e cole o texto na conversa de quem convidou você.</li>
+          <li>O relatório traz versão, ping, perda estimada, se usou o relé da Steam e contadores de mensagens. <strong>Não traz seu SteamID, nem seu nome, nem endereços de rede.</strong></li>
+          <li>Conte também: travou? o amigo parecia “teleportar”? quanto demorou para conectar? jogou em casa ou no 4G?</li>
+        </ul>
+      </div>
+      <div class="painel" data-revelar style="--i:2">
+        <h2 class="titulo" id="t-problemas"><svg class="icone" aria-hidden="true"><use href="#i-ajuda"/></svg>Problemas comuns</h2>
+        <ul>
+          <li><strong>“A Steam não está aberta”:</strong> abra a Steam, entre na conta e espere. O jogo tenta de novo sozinho.</li>
+          <li><strong>“Sala cheia ou fechada”:</strong> o código está errado ou o amigo já saiu. Peça uma sala nova.</li>
+          <li>O progresso fica salvo na pasta do seu usuário do Windows, não na pasta extraída. Dá para apagar a pasta do jogo depois do teste.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
-  <footer>Versão de teste 0.33.8 · página estática, sem coleta de dados.</footer>
+  <!-- Sobre -->
+  <section class="secao secao--clara" id="sobre" aria-labelledby="t-sobre" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="conteudo">
+      <div class="painel" data-revelar style="max-width:860px;margin:0 auto">
+        <h2 class="titulo" id="t-sobre"><svg class="icone" aria-hidden="true"><use href="#i-escudo"/></svg>Sobre este teste</h2>
+        <p>É um teste <strong>fechado</strong> do jogo Divine Tower, que ainda está em desenvolvimento. Por favor, não redistribua o arquivo. O jogo usa o AppID 480 (Spacewar) apenas para testar a rede da Steam e não é distribuído pela Valve. As salas do AppID 480 são compartilhadas com todos que usam o Spacewar; o jogo só mostra salas deste jogo e desta versão.</p>
+        <p>O pacote inclui a biblioteca <code>steam_api64.dll</code> da Steamworks SDK da Valve.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="rodape">
+  <div class="conteudo">
+    <img src="assets/img/logo-480.webp" width="480" height="320" loading="lazy" alt="Divine Tower">
+    <p><strong>Teste fechado.</strong> Não redistribua o arquivo nem compartilhe esta página fora do grupo de testadores.</p>
+    <p>Versão de teste 0.33.8 · página estática, sem coleta de dados.</p>
+    <p><a href="#topo">Voltar ao topo</a></p>
+  </div>
+</footer>
 </body>
 </html>
