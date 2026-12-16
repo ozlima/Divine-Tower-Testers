@@ -1,0 +1,33 @@
+{
+  "formato": 1,
+  "jogo": "0.33.8",
+  "rev": "b8",
+  "sequencia": 1797460570,
+  "emitidoEm": "2026-12-16T22:36:11.441Z",
+  "launcherMin": 3,
+  "pacote": {
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b8/divine-tower-jogo-0.33.8-b8.zip",
+    "tamanho": 16299892,
+    "sha256": "860522493c234f1b63cf920501009c927d01726790dc6600ad155e66b4427a6f"
+  },
+  "revogadas": [],
+  "launcher": {
+    "versao": 3,
+    "baseMin": 1,
+    "pacote": {
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b8/divine-tower-launcher-L3.zip",
+      "tamanho": 200121,
+      "sha256": "23c36d7d3020272a5982c7d0d68ec6e7c6d19b2117f1bb32cc7f43a524fb09f6"
+    },
+    "completo": {
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b8/Divine-Tower-Teste-Steam-0.33.8-b8.zip",
+      "tamanho": 166235100,
+      "sha256": "294377d3a6e304e828711c66f7cdde431486e83de458d7dde4e53b5e1bc57966"
+    }
+  },
+  "assinatura": {
+    "algoritmo": "ed25519",
+    "chaveId": "659719198fa80138",
+    "valor": "uk3/7BzdN0GsPptH+qBbqX/P4dwHHcFEh101Mgoslh7bL7KkKoLjldSNNLm91xz+tOu5Oz3ByMQCrDl2+87iDw=="
+  }
+}
