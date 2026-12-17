@@ -1,33 +1,33 @@
 {
   "formato": 1,
   "jogo": "0.33.8",
-  "rev": "b15",
-  "sequencia": 1797474603,
-  "emitidoEm": "2026-12-17T02:30:04.562Z",
-  "launcherMin": 10,
+  "rev": "b16",
+  "sequencia": 1797475244,
+  "emitidoEm": "2026-12-17T02:40:46.204Z",
+  "launcherMin": 11,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b15/divine-tower-jogo-0.33.8-b15.zip",
-    "tamanho": 38228412,
-    "sha256": "7e9c7f4b206bf63547984e39577bf7d7f5020072c6fabfb9913c445aa4e14551"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b16/divine-tower-jogo-0.33.8-b16.zip",
+    "tamanho": 38228406,
+    "sha256": "9ff862e8d7a08eb68a7088c9eba96ab0a24646621f27be7e97ebc6003c79d245"
   },
   "revogadas": [],
   "launcher": {
-    "versao": 10,
+    "versao": 11,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b15/divine-tower-launcher-L10.zip",
-      "tamanho": 205497,
-      "sha256": "bcaf4cb9d393f76dff62d0b76f6ee274ca4dd77eeb7374635f680f5ea49b5e70"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b16/divine-tower-launcher-L11.zip",
+      "tamanho": 206837,
+      "sha256": "7b2c7fe96b0db1eaa66433bcdaa11b4788ca40c236400de52b5eee8252470bdc"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b15/Divine-Tower-Teste-Steam-0.33.8-b15.zip",
-      "tamanho": 188180683,
-      "sha256": "e2e75e874ca84c1b632131567ab38066a86f45cc75ff434bad8755edb40ec286"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b16/Divine-Tower-Teste-Steam-0.33.8-b16.zip",
+      "tamanho": 188182022,
+      "sha256": "229e5909929bcdabb596b1b424416b94f8f429dec9d013b50552ce57f7f6e930"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "EqT+8CZboYvXwcvjXmj94ytetccLPQFYt6+oElMuNVt9wG/Nu/fG9Xtd5cY6hsdxx9N/kt9qCxIxa6E/H/xPCQ=="
+    "valor": "RIYXvdy3xb4A7PW3W+jecMxMv2E/fJdkSfxFnvEvGbm3Rjvb1cp0ptI2hgLG9GJyB11Xar6yILuL3qr4VDAACQ=="
   }
 }
