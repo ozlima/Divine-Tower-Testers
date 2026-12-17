@@ -3,6 +3,6 @@
 Página de download do teste fechado do co-op de Divine Tower pela rede da Steam.
 
 - Página: https://ozlima.github.io/Divine-Tower-Testers/
-- Download: anexo da [Release jogo-0.33.8-b13](https://github.com/ozlima/Divine-Tower-Testers/releases/tag/jogo-0.33.8-b13)
+- Download: anexo da [Release jogo-0.33.8-b14](https://github.com/ozlima/Divine-Tower-Testers/releases/tag/jogo-0.33.8-b14)
 
 Este repositório só tem a página. O código do jogo não está aqui. O arquivo `.zip` fica como anexo da Release e não é versionado.
