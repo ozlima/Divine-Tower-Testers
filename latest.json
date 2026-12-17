@@ -1,33 +1,33 @@
 {
   "formato": 1,
   "jogo": "0.33.8",
-  "rev": "b26",
-  "sequencia": 1797484562,
-  "emitidoEm": "2026-12-17T05:16:04.002Z",
+  "rev": "b27",
+  "sequencia": 1797490604,
+  "emitidoEm": "2026-12-17T06:56:47.191Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b26/divine-tower-jogo-0.33.8-b26.zip",
-    "tamanho": 48054040,
-    "sha256": "300dd57253b6394930a89828679add15a99077ce54f6915c429e3d8140ca8e4b"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b27/divine-tower-jogo-0.33.8-b27.zip",
+    "tamanho": 48053619,
+    "sha256": "2bc85030e793e63d107dbdbb4cfe5ea193d9e20dbc183d2d96833a0a774632e2"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b26/divine-tower-launcher-L21.zip",
-      "tamanho": 209859,
-      "sha256": "5f47e4184c8a49018e2b66b01d8d5377f8d5aa7e5852b68420e66e5ad3bc1b01"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b27/divine-tower-launcher-L21.zip",
+      "tamanho": 209818,
+      "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b26/Divine-Tower-Teste-Steam-0.33.8-b26.zip",
-      "tamanho": 198015640,
-      "sha256": "01c047e4f60eef1d865c97b8d6975ca5013faa284edd0dbf20278136f220786e"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b27/Divine-Tower-Teste-Steam-0.33.8-b27.zip",
+      "tamanho": 198015113,
+      "sha256": "224f8f790ce82dddb782155dce872ce476b35e8c876f4d8e157ce61b59d599a4"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "n3OdDsjnIBWTsLG+kwuN7l4UteuTZpr3DzDANjT2rylgenVfSPcrb1r5mWt1CRLcdcte5Uk7ZsLCm4x4T9GYBA=="
+    "valor": "i2PjkkWLVf7W1TNpvrgLZTTRpw89wvBYO4XRCSxI9z8VsoIuQ51JqBfDg4qHHcuFvos2VZLAeEBjW53xMmnYBA=="
   }
 }
