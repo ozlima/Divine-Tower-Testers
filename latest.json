@@ -1,33 +1,33 @@
 {
   "formato": 1,
   "jogo": "0.33.8",
-  "rev": "b18",
-  "sequencia": 1797475841,
-  "emitidoEm": "2026-12-17T02:50:42.548Z",
-  "launcherMin": 13,
+  "rev": "b19",
+  "sequencia": 1797476114,
+  "emitidoEm": "2026-12-17T02:55:16.190Z",
+  "launcherMin": 14,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b18/divine-tower-jogo-0.33.8-b18.zip",
-    "tamanho": 38228405,
-    "sha256": "45c2f85cab2a093fb4bf03aca3fe84f548ee3473373baaee87ad46de7da8ced1"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b19/divine-tower-jogo-0.33.8-b19.zip",
+    "tamanho": 38228406,
+    "sha256": "c92fbffa1fd095559e3d4057bceea143bc2f19f11482573405ed39b68b18125d"
   },
   "revogadas": [],
   "launcher": {
-    "versao": 13,
+    "versao": 14,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b18/divine-tower-launcher-L13.zip",
-      "tamanho": 207324,
-      "sha256": "d4fd56688812f02781f0d62906c815c574eeaf5fa4eee65b4384d7ef07b4488e"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b19/divine-tower-launcher-L14.zip",
+      "tamanho": 207645,
+      "sha256": "421f841e6c36e96764b83e1d573c1f8ce0fb251c96a20bdc650ee3691d99f3e4"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b18/Divine-Tower-Teste-Steam-0.33.8-b18.zip",
-      "tamanho": 188182495,
-      "sha256": "f418e349dc0d3403ce6655e5ab4b0f7db9e8ccc5a5e40a23e1b32d2f5635de16"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.33.8-b19/Divine-Tower-Teste-Steam-0.33.8-b19.zip",
+      "tamanho": 188182822,
+      "sha256": "c3489204eff26822b8cf54384a07ca3acc5015880366eef1c1d7814d98b1023a"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "EMQfBuf2wPPKgSofEy9vPDISUP87X2YzO5FX9DBiOs3WNU00H/xu3fS2lVt9mpwA0TL2ezmTH5b4vptiWJGhCA=="
+    "valor": "9EP0aM1G42PAHRI+WrFnPFbSUMRYjPtuG5jLPWQwX6Megb0xLL19dEEBj3W+lqKoUGUQnt0e94+k+Z07B49TBQ=="
   }
 }
