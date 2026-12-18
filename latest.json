@@ -1,33 +1,33 @@
 {
   "formato": 1,
-  "jogo": "0.34.5",
-  "rev": "b35",
-  "sequencia": 1797550100,
-  "emitidoEm": "2026-12-17T23:28:21.771Z",
+  "jogo": "0.34.6",
+  "rev": "b36",
+  "sequencia": 1797553864,
+  "emitidoEm": "2026-12-18T00:31:07.186Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.5-b35/divine-tower-jogo-0.34.5-b35.zip",
-    "tamanho": 55131456,
-    "sha256": "aa34df4361b9a23ed0254cd9e3ed9c3b5c0d618bf3990b594b727764261345fc"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.6-b36/divine-tower-jogo-0.34.6-b36.zip",
+    "tamanho": 55150925,
+    "sha256": "cca9ea08fe709fa93495d56354977d3db29a0aa7a6be371814bfeec6fe759b7b"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.5-b35/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.6-b36/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.5-b35/Divine-Tower-Teste-Steam-0.34.5-b35.zip",
-      "tamanho": 205099173,
-      "sha256": "1da1c341119a048bd0cddd5c10c4b84c79ce9f6daa77d10994e2f6c9f610fdfd"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.6-b36/Divine-Tower-Teste-Steam-0.34.6-b36.zip",
+      "tamanho": 205119147,
+      "sha256": "2f87c6ca2e66b525fbea09df6e99d292b54fd8d01757e98c6a03ff4f276757cf"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "xO0WmdCHUZpen4UHS4vYRZtkf4Ar6yM6jkRSen15nAFZwQnDoWbLrlvhSn4wtQJIwtGNTehpbl41RAQXYZCVAw=="
+    "valor": "fsSXLyHPEs3+ocmYqELeO83s44Rx2Up1t5yHCfRdtrtozpQ0c3wxAFzb9Z1opHkdjpDUGOtgDvTkFjvQEF7QDA=="
   }
 }
