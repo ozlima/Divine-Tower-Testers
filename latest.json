@@ -1,33 +1,33 @@
 {
   "formato": 1,
-  "jogo": "0.34.12",
-  "rev": "b42",
-  "sequencia": 1797565112,
-  "emitidoEm": "2026-12-18T03:38:34.893Z",
+  "jogo": "0.34.13",
+  "rev": "b43",
+  "sequencia": 1797567232,
+  "emitidoEm": "2026-12-18T04:13:54.494Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.12-b42/divine-tower-jogo-0.34.12-b42.zip",
-    "tamanho": 55230413,
-    "sha256": "9e143954afe865f9a926321617ac7c5d60fa1ed57e7234de061f74946de69567"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.13-b43/divine-tower-jogo-0.34.13-b43.zip",
+    "tamanho": 55233751,
+    "sha256": "fa03ecddbee3a89ccc032ae301de4dd5015308ab3ef95d94e1f8b9b8bdf1f8f0"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.12-b42/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.13-b43/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.12-b42/Divine-Tower-Teste-Steam-0.34.12-b42.zip",
-      "tamanho": 205203341,
-      "sha256": "de1d59a249a9397335daa20b266c66ceca38de9db4d0502632eb2e92f42b9ae9"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.13-b43/Divine-Tower-Teste-Steam-0.34.13-b43.zip",
+      "tamanho": 205206681,
+      "sha256": "b31c67942e68a57348ed71b892350e78b49e15793f00c8c00fd2c3986ecbc5bb"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "fgbEdH3eIjlw1MmHBC+CeHNEJ7gjeX8BelZxBMEe/nyd/ljusludDJ7hCVxcp+L9zwFYt9dM2oR1eJTSAEzGBQ=="
+    "valor": "+CrGckopLomMCNDapfCpb4h/AcSeXC6VBdNi2v5bXJMi5MwhrVCCxyLpPm7MFkzAMIG1LO5VmItorDIaCVfIAQ=="
   }
 }
