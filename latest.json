@@ -1,33 +1,33 @@
 {
   "formato": 1,
-  "jogo": "0.35.3",
-  "rev": "b50",
-  "sequencia": 1797583059,
-  "emitidoEm": "2026-12-18T08:37:41.805Z",
+  "jogo": "0.35.4",
+  "rev": "b52",
+  "sequencia": 1797609771,
+  "emitidoEm": "2026-12-18T16:02:53.984Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.3-b50/divine-tower-jogo-0.35.3-b50.zip",
-    "tamanho": 55381499,
-    "sha256": "a08a7f461723b9cdd9e333e802c388a416253179f3c4c9bbe4427fe7f3835335"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.4-b52/divine-tower-jogo-0.35.4-b52.zip",
+    "tamanho": 55391651,
+    "sha256": "4d3b37373394dccbee780bbe69092dfb7811c165e02d5d304752383cca7d1233"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.3-b50/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.4-b52/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.3-b50/Divine-Tower-Teste-Steam-0.35.3-b50.zip",
-      "tamanho": 205354100,
-      "sha256": "34b1dd08a4e62cf101aebaa87aa916afe236bcac7bb1c0faa2d4b3526ac57fdf"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.4-b52/Divine-Tower-Teste-Steam-0.35.4-b52.zip",
+      "tamanho": 205364670,
+      "sha256": "a81a5dfb80edf33539060c95c951110ef936a53438f266b14aaaa78c69e4882f"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "T2LpuG4B3yrDzCLXt9esoZqJsqeqvAt09bLvmOu3ua5QxpsokdDnVboIyV18bWo481w8gI8DxHPwkBqutHvQAQ=="
+    "valor": "R3gQUWM3CYVzAqWRwMNvTZZP4I2MqB1p7kcGWY9MWVft0NKfbCutNt136OgFtZVmpd+hdrTTY65snXk4DPPSAg=="
   }
 }
