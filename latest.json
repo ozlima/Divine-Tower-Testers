@@ -1,33 +1,33 @@
 {
   "formato": 1,
-  "jogo": "0.34.14",
-  "rev": "b44",
-  "sequencia": 1797569287,
-  "emitidoEm": "2026-12-18T04:48:10.492Z",
+  "jogo": "0.34.15",
+  "rev": "b45",
+  "sequencia": 1797571525,
+  "emitidoEm": "2026-12-18T05:25:28.150Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.14-b44/divine-tower-jogo-0.34.14-b44.zip",
-    "tamanho": 55237276,
-    "sha256": "babbb626a01d4eed1edc95583f27e4df862e4bf4e87ea5e5424aa6d463364b83"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/divine-tower-jogo-0.34.15-b45.zip",
+    "tamanho": 55297370,
+    "sha256": "6f81f8d9fd2406fd388b0de8cdcec59f9af58cdac1fc3a0a72aecf74c65602db"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.14-b44/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.14-b44/Divine-Tower-Teste-Steam-0.34.14-b44.zip",
-      "tamanho": 205210185,
-      "sha256": "c6e4bc7de0eca926cbf6a1e5026ccfff68c2c58de512e5d0b00b3c92268b51ff"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/Divine-Tower-Teste-Steam-0.34.15-b45.zip",
+      "tamanho": 205271407,
+      "sha256": "70ce5ddcde0c6b7e87ce5e0cce1333a2ad5fa90ee4a14969ee978d4a4dd113f4"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "UkLZiWNbTafnHIsrI9bXZHah33prnKkEiHVasVz6iP9rfn7QVmxk4ZWULQJBdLwiIbNYSdftinb4odUtn6Z7CA=="
+    "valor": "EiIiLg70TLNnWc1uOwzI710/JS9mP9iqjcngZKuc49adAkFh8+4bwL4SzkP8EYKPt+Fbvug/YRlH1R2DCbanAQ=="
   }
 }
