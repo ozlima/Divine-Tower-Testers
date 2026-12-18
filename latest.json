@@ -1,33 +1,33 @@
 {
   "formato": 1,
-  "jogo": "0.34.15",
-  "rev": "b45",
-  "sequencia": 1797571525,
-  "emitidoEm": "2026-12-18T05:25:28.150Z",
+  "jogo": "0.34.16",
+  "rev": "b46",
+  "sequencia": 1797573837,
+  "emitidoEm": "2026-12-18T06:03:59.852Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/divine-tower-jogo-0.34.15-b45.zip",
-    "tamanho": 55297370,
-    "sha256": "6f81f8d9fd2406fd388b0de8cdcec59f9af58cdac1fc3a0a72aecf74c65602db"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.16-b46/divine-tower-jogo-0.34.16-b46.zip",
+    "tamanho": 55303729,
+    "sha256": "bf032edc8416d762c35da2368bbf3711af417ec82d447ba50ae7f83719c6309a"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.16-b46/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.15-b45/Divine-Tower-Teste-Steam-0.34.15-b45.zip",
-      "tamanho": 205271407,
-      "sha256": "70ce5ddcde0c6b7e87ce5e0cce1333a2ad5fa90ee4a14969ee978d4a4dd113f4"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.34.16-b46/Divine-Tower-Teste-Steam-0.34.16-b46.zip",
+      "tamanho": 205277885,
+      "sha256": "c02b78c5fe654f78a30e05c639a2d946436fac90cc322c0e3c5ad7ca28099d2f"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "EiIiLg70TLNnWc1uOwzI710/JS9mP9iqjcngZKuc49adAkFh8+4bwL4SzkP8EYKPt+Fbvug/YRlH1R2DCbanAQ=="
+    "valor": "KDlz2+cphnn6wc86AHjWrqRotJ5h2PB8NlWjPbLhAm58Ww5W5KE3RqGcw1bQnqqQl82DHfY4zwopWltA6YULBw=="
   }
 }
