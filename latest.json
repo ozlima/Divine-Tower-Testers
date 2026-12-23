@@ -1,33 +1,33 @@
 {
   "formato": 1,
   "jogo": "0.35.5",
-  "rev": "b77",
-  "sequencia": 1797977271,
-  "emitidoEm": "2026-12-22T22:07:53.531Z",
+  "rev": "b78",
+  "sequencia": 1797989348,
+  "emitidoEm": "2026-12-23T01:29:10.597Z",
   "launcherMin": 21,
   "pacote": {
-    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b77/divine-tower-jogo-0.35.5-b77.zip",
-    "tamanho": 55969866,
-    "sha256": "1f4e52e8351cdc52ba35c989b60df959bc439599447fb8a31eabc5ba0da05c22"
+    "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b78/divine-tower-jogo-0.35.5-b78.zip",
+    "tamanho": 56016219,
+    "sha256": "c0ce0ef3091a31dd813c5b9ac16b5a82c8a7983eec45ee2895c8cf4fcdd56b62"
   },
   "revogadas": [],
   "launcher": {
     "versao": 21,
     "baseMin": 1,
     "pacote": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b77/divine-tower-launcher-L21.zip",
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b78/divine-tower-launcher-L21.zip",
       "tamanho": 209818,
       "sha256": "804070a086016f4869313bcc61a7835abb097572624f6750290d20b99161bcd0"
     },
     "completo": {
-      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b77/Divine-Tower-Teste-Steam-0.35.5-b77.zip",
-      "tamanho": 205958957,
-      "sha256": "d6a8706936489385e64e0a8701faa8be8010657665539117968246d59c7301a0"
+      "url": "https://github.com/ozlima/Divine-Tower-Testers/releases/download/jogo-0.35.5-b78/Divine-Tower-Teste-Steam-0.35.5-b78.zip",
+      "tamanho": 206006970,
+      "sha256": "e40d5fa8a4669e48e5fecb77af5b1e9f3ca32f22ed7c84c46c52d63c9a460637"
     }
   },
   "assinatura": {
     "algoritmo": "ed25519",
     "chaveId": "659719198fa80138",
-    "valor": "IXRRTZIFuoplIHR0xHsiwyho/H3tGm2DFfYFaauVoveA823pEsFiV1BiHPt1W1YPK2xO46OHK/r+X962sQsDAg=="
+    "valor": "4B8GYDI1y9+2g7Ae6pxwyDkg3garRS2XEo4qsTu3xVL7P/kORRA9qMHXeLJAwyX55mbArI68o4/Ikb5t8fWuCQ=="
   }
 }
